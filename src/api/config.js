@@ -1,4 +1,4 @@
-const configuredBaseUrl = import.meta.env.VITE_API_URLL?.trim();
+const configuredBaseUrl = import.meta.env.VITE_API_URL?.trim();
 
 export const API_BASE_URL = (configuredBaseUrl || "/api").replace(/\/+$/, "");
 
